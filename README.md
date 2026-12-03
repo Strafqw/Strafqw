@@ -1,7 +1,6 @@
 ### Hi, I'm Strafqw 👋
 
 Software engineering student at **42**, working my way from low-level C to Python, algorithms and LLMs.
-Currently **looking for a junior software engineer role**.
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
